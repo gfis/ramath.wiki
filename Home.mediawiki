@@ -1,0 +1,1 @@
+'''Ramath''' is a Java package for mathematics with ''BigRational'' numbers, continued fractions, vector and matrix operations, and for the symbolic manipulation of ''Polynomial''s and diophantine equations. For the latter, the package contains ''Solver''s which expand the variables systematically by building a tree of possible values.
