@@ -7,4 +7,4 @@ This node is a - possibly trivial - solution.
 Such a node is impossible.
 
 === c != 0 and V != 0 ===
-Here we investigate the greatest common divisor ''varGCD'' of the constants of all terms with variables. The node is impossible if ''varGCD'' > 1 and it does not divide ''c''.
+Here we investigate the greatest common divisor ''vgcd'' of the constants of all terms with variables. The node is impossible if ''vgcd'' > 1 and it does not divide ''c''.
