@@ -1,0 +1,9 @@
+Since the tree of possible refined nodes grows very fast (with modular base to the power of the number of variables), it is essential to avoid the expansion of a node as soon as possible. Whenever the [[Tree Solver]]  generates a new node, it calls a series of checks which may decide that the node needs not be further expanded. The different reasons for this tree truncation are implemented in different classes ''XYZReason''.
+
+There is a class ''ReasonFactory'' which instatiates all reason classes, and which applies their checks in sequence as long as the outcome is ''possible''. Any check with result ''impossible'' stops the checking sequence and avoids the further expansion of the node in question.
+
+There are the following reasons for tree truncation:
+* [[Basic Reasons]]
+* [[Same Reason]]
+* [[Similiar Reason]]
+* [[Transposition Reason]]
